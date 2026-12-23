@@ -26674,7 +26674,10 @@
       "soldOut": false,
       "senSpecific": false,
       "general": true,
-      "addedDate": "2026-12-23"
+      "addedDate": "2026-12-23",
+      "lat": 54.6406,
+      "lng": -5.53496,
+      "geoSource": "town"
     },
     {
       "id": "gen-fem-weather-wonders-2027-02-12",
