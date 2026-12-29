@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:58:54.733522+00:00",
+  "updatedAt": "2026-12-29T09:00:24.749788+00:00",
   "region": "Northern Ireland",
   "events": [
     {
@@ -26854,31 +26854,6 @@
       "bookingRequired": true
     },
     {
-      "startDate": "2027-02-09",
-      "endDate": "2027-02-09",
-      "recurring": null,
-      "time": "10:00–13:00",
-      "id": "gen-ards-little-artists-big-imaginations-2027-02-09",
-      "name": "Little Artists, Big Imaginations (ages 8–12), Ards Arts Centre",
-      "description": "February half-term art morning for children aged 8–12, facilitated by Bernice Anderson at Ards Arts Centre. Hands-on art making for doodlers, daydreamers and makers. Bookings are first come, first served; tickets are non-refundable.",
-      "venue": "Ards Arts Centre, Town Hall, Conway Square, Newtownards BT23 4NP",
-      "town": "Newtownards",
-      "county": "County Down",
-      "area": "County Down",
-      "type": "Workshop",
-      "price": "£18",
-      "url": "https://andculture.org.uk/classes/little-artists-big-imaginations-feb",
-      "senSpecific": false,
-      "general": true,
-      "lat": 54.59369,
-      "lng": -5.696,
-      "geoSource": "venue",
-      "addedDate": "2026-12-29",
-      "ageMin": 8,
-      "ageMax": 12,
-      "bookingRequired": true
-    },
-    {
       "startDate": "2027-04-03",
       "endDate": "2027-04-03",
       "recurring": null,
@@ -26901,31 +26876,6 @@
       "addedDate": "2026-12-29",
       "ageMin": 2,
       "ageMax": 7,
-      "bookingRequired": true
-    },
-    {
-      "startDate": "2027-04-06",
-      "endDate": "2027-04-06",
-      "recurring": null,
-      "time": "10:00–13:00",
-      "id": "gen-ards-little-artists-big-imaginations-easter-2027-04-06",
-      "name": "Easter Little Artists, Big Imaginations (ages 8–12), Ards Arts Centre",
-      "description": "Art morning during the Easter school holidays for children aged 8–12, facilitated by Bernice Anderson at Ards Arts Centre. Hands-on art making with plenty of guidance and encouragement. Bookings are first come, first served; tickets are non-refundable.",
-      "venue": "Ards Arts Centre, Town Hall, Conway Square, Newtownards BT23 4NP",
-      "town": "Newtownards",
-      "county": "County Down",
-      "area": "County Down",
-      "type": "Seasonal",
-      "price": "£18",
-      "url": "https://andculture.org.uk/classes/little-artists-big-imaginations-apr",
-      "senSpecific": false,
-      "general": true,
-      "lat": 54.59369,
-      "lng": -5.696,
-      "geoSource": "venue",
-      "addedDate": "2026-12-29",
-      "ageMin": 8,
-      "ageMax": 12,
       "bookingRequired": true
     },
     {
